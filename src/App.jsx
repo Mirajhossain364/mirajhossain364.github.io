@@ -1010,6 +1010,7 @@ const App = () => {
       <footer className="border-t border-line">
         <div className="max-w-site mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-faint">
           <p>© {new Date().getFullYear()} Miraz Hossain</p>
+          <a className="hover:text-ink" referrerPolicy="no-referrer" rel="noreferrer noopener" href="https://miraz-admin-29f6.mirajhossain364-4b0.workers.dev/">Admin login</a>
           <SocialLinks />
         </div>
       </footer>
